@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Karla', sans-serif;
+  background-color: #e8f1f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  width: 630px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.top {
+  background-color: white;
+  padding: 40px;
+}
+
+.top h1 {
+  font-size: 1.4rem;
+  color: hsl(179, 62%, 43%);
+  margin-bottom: 18px;
+}
+
+.top h3 {
+  font-size: 1rem;
+  color: hsl(71, 73%, 54%);
+  margin-bottom: 14px;
+}
+
+.top p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: hsl(218, 22%, 67%);
+}
+
+.bottom {
+  display: flex;
+}
+
+.subscription {
+  background-color: hsl(179, 47%, 52%);
+  padding: 40px;
+  width: 50%;
+}
+
+.why {
+  background-color: hsl(179, 62%, 58%);
+  padding: 40px;
+  width: 50%;
+}
+
+.subscription h2,
+.why h2 {
+  font-size: 1rem;
+  color: white;
+  margin-bottom: 18px;
+}
+
+/* FIX: align $29 and "per month" on the same line */
+.price-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1;
+}
+
+.per-month {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75); /* slightly faded, like in the design */
+}
+
+.subscription p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.subscription a {
+  display: block;
+  background-color: hsl(71, 73%, 54%);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 26px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.why ul {
+  list-style: none;
+}
+
+.why li {
+  color: rgba(255, 255, 255, 0.75); /* slightly transparent like design */
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    margin: 20px;
+  }
+
+  .bottom {
+    flex-direction: column;
+  }
+
+  .subscription,
+  .why {
+    width: 100%;
+  }
+}
